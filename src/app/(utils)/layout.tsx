@@ -5,7 +5,8 @@ export default function UtilsLayout({
 }>) {
   return (
     <>
-      Sidebar
+      <h1>Sweetsan</h1>
+      <p>This is a page Children </p>
       {Children}
     </>
   );
