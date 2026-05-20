@@ -1,13 +1,13 @@
 export default function UtilsLayout({
-  Children,
+  children,
 }: Readonly<{
-  Children: React.ReactNode;
+  children: React.ReactNode;
 }>) {
   return (
     <>
       <h1>Sweetsan</h1>
       <p>This is a page Children </p>
-      {Children}
+      {children}
     </>
   );
 }
